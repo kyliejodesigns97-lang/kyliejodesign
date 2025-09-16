@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Graphic Design Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/your-logo.png">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    /* Reset */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* Fonts */
+    body {
+      font-family: 'Roboto', sans-serif;
+      color: #333;
+      line-height: 1.6;
+      background-color: #ffffff;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 20px;
+      background-color: #ffffff;
+      border-bottom: 2px solid #5a9bd4;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      height: 60px;
+    }
+
+    .logo-link {
+      display: inline-block;
+      cursor: pointer;
+    }
+
+    nav a {
+      color: #333;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover { color: #5a9bd4; }
+
+    /* Hero Section */
+    #hero {
+      text-align: center;
+      padding: 80px 20px;
+      background-color: #f0f8ff;
+    }
+
+    #hero h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2.5rem;
+      color: #5a9bd4;
+      margin-bottom: 10px;
+    }
+
+    #hero p { font-size: 1.2rem; color: #555; }
+
+    /* Sections */
+    section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+    section h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2rem;
+      margin-bottom: 20px;
+      text-align: center;
+      color: #5a9bd4;
+    }
+
+    /* Portfolio */
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .project {
+      background-color: #f9f9f9;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(173,216,230,0.4);
+      overflow: hidden;
+      width: 300px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .project:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(173,216,230,0.7);
+    }
+
+    .project img {
+      width: 100%;
+      height: auto;
+      transition: transform 0.3s;
+    }
+
+    .project:hover img { transform: scale(1.05); }
+
+    .project h3 {
+      font-family: 'Montserrat', sans-serif;
+      margin: 10px 0;
+      color: #5a9bd4;
+    }
+
+    .project p {
+      padding: 0 10px 15px;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    /* Contact */
+    #contact p {
+      text-align: center;
+      margin: 10px 0;
+      color: #333;
+    }
+
+    #contact a {
+      color:#5a9bd4;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    #contact a:hover { color: #87cefa; }
+
+    /* Footer */
+    footer {
+      background-color: #ffffff;
+      color: #5a9bd4;
+      text-align: center;
+      padding: 20px;
+      border-top: 2px solid #5a9bd4;
+    }
+
+    /* Back Home Links */
+    .back-home {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 10px 20px;
+      border: 2px solid #5a9bd4;
+      border-radius: 8px;
+      color: #5a9bd4;
+      text-decoration: none;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .back-home:hover {
+      background-color: #5a9bd4;
+      color: #fff;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header { flex-direction: column; align-items: flex-start; }
+      nav { margin-top: 10px; }
+      .projects { flex-direction: column; align-items: center; }
+      .project { width: 90%; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header with Logo + Nav -->
+  <header>
+    <a href="index.html" class="logo-link">
+      <img src="images/logoname.png" alt="My Logo" class="logo">
+    </a>
+    <nav>
+      <a href="advertising.html">Advertising</a>
+      <a href="infographics.html">Infographics</a>
+      <a href="prints.html">Prints</a>
+      <a href="churchgraphics.html">Church Graphics</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-container">
+      <div class="hero-text">
+        <h2>Hi, I’m Kylie Jo</h2>
+        <p>Graphic Designer | Advertising | Infographics | Prints</p>
+        <p>Email: <a href="mailto:kyliejodesigns97@gmail.com">kyliejodesigns97@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- Portfolio Section -->
+  <section id="portfolio">
+    <h2>My Work</h2>
+    <div class="projects">
+      <a href="advertising.html" class="project">
+        <img src="images/freshfarm.jpg" alt="Advertising Project - Fresh Farm">
+        <h3>Advertising</h3>
+        <p>Creative campaigns and promotional visuals.</p>
+      </a>
+      
+      <a href="infographics.html" class="project">
+        <img src="images/infographic.jpg" alt="Infographics Project">
+        <h3>Infographics</h3>
+        <p>Data-driven designs made visually engaging.</p>
+      </a>
+
+      <a href="prints.html" class="project">
+        <img src="images/printmag.jpg" alt="Print Project">
+        <h3>Prints</h3>
+        <p>Posters, flyers, and other print materials.</p>
+      </a>
+
+      <a href="churchgraphics.html" class="project">
+        <img src="images/madetoworship.jpg" alt="Church Graphics Project">
+        <h3>Church Graphics</h3>
+        <p>A series of sermon title slides designed to visually reinforce messages and themes. Each slide is created to capture attention, set the tone for worship, and support the overall atmosphere of the service.</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:kyliejodesigns97@gmail.com">kyliejodesigns97@gmail.com</a></p>
+    <p>LinkedIn: <a href="#">www.linkedin.com/in/kylie-andrews-1585b3370</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Kylie Jo Andrews. All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infographics | My Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/your-logo.png">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Roboto', sans-serif; color: #333; background-color: #ffffff; line-height: 1.6; }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 20px;
+      background-color: #ffffff;
+      border-bottom: 2px solid #add8e6;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      height: 60px;
+    }
+
+    .logo-link {
+      display: inline-block;
+      cursor: pointer;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover { color: #add8e6; }
+
+    section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+
+    section h2 {
+      text-align: center;
+      color: #add8e6;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .project {
+      background-color: #f9f9f9;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(173,216,230,0.4);
+      width: 300px;
+      text-align: center;
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+      color: inherit;
+    }
+
+    .project:hover { transform: translateY(-8px); box-shadow: 0 8px 20px rgba(173,216,230,0.7); }
+
+    .project img { width: 100%; height: auto; transition: transform 0.3s; }
+    .project:hover img { transform: scale(1.05); }
+
+    .project h3 { color: #add8e6; margin: 10px 0; font-family: 'Montserrat', sans-serif; }
+    .project p { padding: 0 10px 15px; color: #555; font-size: 0.95rem; }
+
+    .back-home {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 10px 20px;
+      border: 2px solid #add8e6;
+      border-radius: 8px;
+      color: #add8e6;
+      text-decoration: none;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .back-home:hover { background-color: #add8e6; color: #fff; }
+
+    @media (max-width: 768px) { 
+      header { flex-direction: column; align-items: flex-start; } 
+      nav { margin-top: 10px; } 
+      .projects { flex-direction: column; align-items: center; } 
+      .project { width: 90%; } 
+    }
+  </style>
+</head>
+<body>
+  <!-- Header with Logo + Nav -->
+  <header>
+    <a href="index.html" class="logo-link">
+      <img src="images/logoname.png" alt="My Logo" class="logo">
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="advertising.html">Advertising</a>
+      <a href="infographics.html">Infographics</a>
+      <a href="prints.html">Prints</a>
+      <a href="churchgraphics.html">Church Graphics</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Infographics Gallery</h2>
+    <div class="projects">
+      <div class="project">
+        <img src="images/infographic.jpg" alt="Infographic 1">
+        <h3>Infographic: Social Media Demographics</h3>
+        <p>A visually engaging infographic that breaks down social media use by demographics, using icons, charts, and color to make complex data clear and easy to understand.</p>
+      </div>
+      <div class="project">
+        <img src="images/purpleinfo.jpg" alt="Infographic 2">
+        <h3>Infographic: Sales Analysis</h3>
+        <p>A data-driven infographic highlighting sales performance through charts, graphs, and visual hierarchy to present insights in a clean, professional way.</p>
+      </div>
+      <!-- Add more projects here -->
+    </div>
+    <a href="index.html" class="back-home">← Back to Home</a>
+  </section>
+</body>
+</html>
